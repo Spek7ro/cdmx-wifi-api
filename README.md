@@ -60,6 +60,9 @@ graph TD
 
 ### Pasos:
 1.  Clona el repositorio.
+```bash
+    git clone https://github.com/Spek7ro/cdmx-wifi-api.git
+```
 2.  Ejecuta el siguiente comando en la raíz del proyecto:
     ```bash
     docker-compose up --build
